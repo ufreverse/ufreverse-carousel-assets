@@ -1,0 +1,10 @@
+{
+  "posts": [
+    {
+      "platform": "facebook",
+      "caption": "Your caption here",
+      "hashtags": "#WordPress #WebDesign",
+      "image": "https://raw.githubusercontent.com/ufreverse/ufreverse-carousel-assets/main/folder/slide_1.jpg"
+    }
+  ]
+}
